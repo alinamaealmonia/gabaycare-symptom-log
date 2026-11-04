@@ -1,0 +1,26 @@
+note,labels
+"Did not sleep well and woke up several times.",sleep
+"Barely touched lunch and said she was not hungry.",appetite
+"Complained of a sore back in the afternoon.",pain
+"Coughed repeatedly through the night.",breathing
+"Needed help standing up from the chair.",movement
+"Slept for only two hours and ate little breakfast.",sleep|appetite
+"Said the legs were aching and walking was difficult.",pain|movement
+"Had very little energy and rested most of the morning.",sleep
+"Ate only a few spoonfuls of soup.",appetite
+"Was short of breath after moving to the chair.",breathing|movement
+"Woke often because of discomfort in the shoulder.",sleep|pain
+"Needed assistance turning over in bed.",movement
+"Was not interested in the food we served today.",appetite
+"Seemed uncomfortable when changing position.",pain|movement
+"Had difficulty settling down for sleep.",sleep
+"Noticed more coughing than usual while resting.",breathing
+"Ate a little but complained of stomach discomfort.",appetite|pain
+"Walked a shorter distance than yesterday.",movement
+"Rested in the afternoon after sleeping poorly at night.",sleep
+"Mentioned pain in the knees while standing.",pain|movement
+"Skipped breakfast and drank a small amount of water.",appetite
+"Breathing seemed uncomfortable while lying flat.",breathing
+"Was awake for a long time during the night.",sleep
+"Needed help getting to the bathroom.",movement
+"Had an ordinary day with no specific symptoms noted.",other

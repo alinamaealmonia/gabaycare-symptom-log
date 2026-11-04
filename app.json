@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "GabayCare Symptom Log",
+    "slug": "gabaycare-symptom-log",
+    "scheme": "gabaycaresymptomlog",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#F8F7F3",
+    "android": {
+      "package": "com.gabaycare.symptomlog"
+    },
+    "ios": {
+      "bundleIdentifier": "com.gabaycare.symptomlog",
+      "supportsTablet": true
+    }
+  }
+}
