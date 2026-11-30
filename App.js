@@ -11,7 +11,7 @@ const TABS = [
   { id: 'home', label: 'Home', symbol: '⌂' },
   { id: 'log', label: 'Log', symbol: '+' },
   { id: 'history', label: 'History', symbol: '▤' },
-  { id: 'model', label: 'ML plan', symbol: '✧' }
+  { id: 'model', label: 'ML info', symbol: '✧' }
 ];
 
 export default function App() {
@@ -78,7 +78,7 @@ export default function App() {
           <Text style={styles.brandName}>gabay<Text style={{ color: colors.sage }}>care</Text></Text>
           <Text style={styles.brandSub}>SYMPTOM LOG PROTOTYPE</Text>
         </View>
-        <View style={styles.student}><Text style={styles.studentText}>PIT 1</Text></View>
+        <View style={styles.student}><Text style={styles.studentText}>PIT 2</Text></View>
       </View>
       <ScrollView keyboardShouldPersistTaps="handled" contentContainerStyle={styles.content}>
         {!loaded ? <ActivityIndicator size="large" color={colors.sage} style={{ marginTop: 80 }} /> : (

@@ -13,7 +13,7 @@ const steps = [
 export default function ModelScreen() {
   return (
     <View>
-      <SectionTitle kicker="Future integration" title="Where ML will fit" description="This screen explains the proposed model integration. The current app does not perform ML inference." />
+      <SectionTitle kicker="PIT 2 • Model integration" title="How MiniLM works" description="The Log screen now requests real MiniLM suggestions from the Python API when configured and online. You review the categories before saving." />
       <View style={styles.banner}>
         <Text style={styles.bannerLabel}>SELECTED HUGGING FACE MODEL</Text>
         <Text style={styles.bannerTitle}>all-MiniLM-L6-v2</Text>

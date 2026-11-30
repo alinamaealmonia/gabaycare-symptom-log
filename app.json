@@ -8,11 +8,17 @@
     "userInterfaceStyle": "light",
     "backgroundColor": "#F8F7F3",
     "android": {
-      "package": "com.gabaycare.symptomlog"
+      "package": "com.gabaycare.symptomlog",
+      "edgeToEdgeEnabled": true
     },
     "ios": {
       "bundleIdentifier": "com.gabaycare.symptomlog",
       "supportsTablet": true
+    },
+    "extra": {
+      "eas": {
+        "projectId": "45ef444b-ec78-4ec2-98db-aaf62358938a"
+      }
     }
   }
 }

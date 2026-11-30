@@ -7,3 +7,8 @@ web-build/
 .env
 .env.*
 !*.example
+
+backend/.venv/
+__pycache__/
+.pytest_cache/
+.pit2-backup/

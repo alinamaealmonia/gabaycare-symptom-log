@@ -3,6 +3,7 @@ import { Alert, StyleSheet, Text, TextInput, View } from 'react-native';
 import { CATEGORIES } from '../constants/categories';
 import { colors } from '../constants/theme';
 import { Pill, PrimaryButton, SectionTitle } from '../components/Shared';
+import MLSuggest from '../components/MLSuggest';
 
 export default function LogScreen({ onSave, navigate }) {
   const [note, setNote] = useState('');
@@ -50,14 +51,15 @@ export default function LogScreen({ onSave, navigate }) {
         textAlignVertical="top"
       />
       <Text style={styles.counter}>{note.length}/1000 characters</Text>
+      <MLSuggest note={note} onApply={(ids) => setSelected(previous => [...new Set([...previous, ...ids])])} />
       <Text style={[styles.label, { marginTop: 19 }]}>SELECT ONE OR MORE CATEGORIES</Text>
-      <Text style={styles.hint}>Categories are selected manually. A future ML model may suggest them.</Text>
+      <Text style={styles.hint}>Categories can be selected manually, or suggested by MiniLM above. You can correct them before saving.</Text>
       <View style={styles.pills}>
         {CATEGORIES.map(item => <Pill key={item.id} label={item.name} emoji={item.emoji} selected={selected.includes(item.id)} onPress={() => toggle(item.id)} />)}
       </View>
       <View style={styles.notice}>
-        <Text style={styles.noticeTitle}>✨ Future ML feature</Text>
-        <Text style={styles.noticeBody}>MiniLM could compare your note with symptom-category descriptions and suggest relevant labels. You would review them before saving.</Text>
+        <Text style={styles.noticeTitle}>✨ How suggestions work</Text>
+        <Text style={styles.noticeBody}>MiniLM suggests categories using semantic similarity. Review each suggestion before saving; it does not assess symptom severity.</Text>
       </View>
       <PrimaryButton label={saving ? 'Saving…' : 'Save observation'} onPress={submit} disabled={saving} />
       <Text style={styles.footnote}>Avoid entering names or identifying patient details in this student prototype. Records are stored locally on the device without encryption.</Text>
