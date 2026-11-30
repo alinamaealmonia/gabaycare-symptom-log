@@ -2,8 +2,6 @@
 
 A mobile symptom logging application developed using **React Native and Expo**, integrated with the **MiniLM machine learning model** for symptom-category suggestions.
 
-This application is inspired by GabayCare's daily symptom logging feature and was developed separately for a Machine Learning class activity, not as the MIT capstone system.
-
 ## Project Overview
 
 GabayCare Symptom Log is designed to help family caregivers organize daily patient observations. Caregivers can write short notes about a patient's condition, receive suggested symptom categories using machine learning, and review the suggestions before saving.
